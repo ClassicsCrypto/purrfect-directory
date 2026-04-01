@@ -1,0 +1,110 @@
+[
+  {
+    "name": "ETHDenver 2027",
+    "slug": "ethdenver-2027",
+    "url": "https://ethdenver.com",
+    "location": "Denver, USA",
+    "date": "2027-02-20",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "NFT.NYC 2026",
+    "slug": "nft-nyc-2026",
+    "url": "https://nft.nyc",
+    "location": "New York, USA",
+    "date": "2026-04-03",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "ETHGlobal Singapore",
+    "slug": "ethglobal-singapore",
+    "url": "https://ethglobal.com",
+    "location": "Singapore",
+    "date": "2026-09-15",
+    "type": "hackathon",
+    "verified": false
+  },
+  {
+    "name": "Consensus 2026",
+    "slug": "consensus-2026",
+    "url": "https://consensus.coindesk.com",
+    "location": "Austin, USA",
+    "date": "2026-05-27",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "TOKEN2049",
+    "slug": "token2049",
+    "url": "https://token2049.com",
+    "location": "Singapore",
+    "date": "2026-09-20",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "BUIDL Asia",
+    "slug": "buidl-asia",
+    "url": "https://buidl.asia",
+    "location": "Seoul, South Korea",
+    "date": "2026-08-10",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "EthCC",
+    "slug": "ethcc",
+    "url": "https://ethcc.io",
+    "location": "Paris, France",
+    "date": "2026-07-17",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "Permissionless",
+    "slug": "permissionless",
+    "url": "https://blockworks.co/events/permissionless",
+    "location": "Austin, USA",
+    "date": "2026-10-11",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "NFT Paris",
+    "slug": "nft-paris",
+    "url": "https://nftparis.xyz",
+    "location": "Paris, France",
+    "date": "2026-02-24",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "ETHDubai",
+    "slug": "ethdubai",
+    "url": "https://ethdubai.xyz",
+    "location": "Dubai, UAE",
+    "date": "2026-03-05",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "Liscon",
+    "slug": "liscon",
+    "url": "https://liscon.org",
+    "location": "Lisbon, Portugal",
+    "date": "2026-10-28",
+    "type": "conference",
+    "verified": false
+  },
+  {
+    "name": "DevConnect",
+    "slug": "devconnect",
+    "url": "https://devconnect.org",
+    "location": "Istanbul, Turkey",
+    "date": "2026-11-12",
+    "type": "conference",
+    "verified": false
+  }
+]

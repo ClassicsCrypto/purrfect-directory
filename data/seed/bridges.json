@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Arbitrum Bridge",
+    "slug": "arbitrum-bridge",
+    "url": "https://bridge.arbitrum.io",
+    "type": "official-bridge",
+    "chains": ["ethereum", "arbitrum"],
+    "verified": false
+  },
+  {
+    "name": "Optimism Bridge",
+    "slug": "optimism-bridge",
+    "url": "https://app.optimism.io/bridge",
+    "type": "official-bridge",
+    "chains": ["ethereum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Base Bridge",
+    "slug": "base-bridge",
+    "url": "https://bridge.base.org",
+    "type": "official-bridge",
+    "chains": ["ethereum", "base"],
+    "verified": false
+  },
+  {
+    "name": "Polygon Bridge",
+    "slug": "polygon-bridge",
+    "url": "https://wallet.polygon.technology/bridge",
+    "type": "official-bridge",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "zkSync Bridge",
+    "slug": "zksync-bridge",
+    "url": "https://bridge.zksync.io",
+    "type": "official-bridge",
+    "chains": ["ethereum", "zksync"],
+    "verified": false
+  },
+  {
+    "name": "Starknet Bridge",
+    "slug": "starknet-bridge",
+    "url": "https://starkgate.starknet.io",
+    "type": "official-bridge",
+    "chains": ["ethereum", "starknet"],
+    "verified": false
+  },
+  {
+    "name": "Linea Bridge",
+    "slug": "linea-bridge",
+    "url": "https://bridge.linea.build",
+    "type": "official-bridge",
+    "chains": ["ethereum", "linea"],
+    "verified": false
+  },
+  {
+    "name": "Scroll Bridge",
+    "slug": "scroll-bridge",
+    "url": "https://scroll.io/bridge",
+    "type": "official-bridge",
+    "chains": ["ethereum", "scroll"],
+    "verified": false
+  },
+  {
+    "name": "Stargate",
+    "slug": "stargate",
+    "url": "https://stargate.finance",
+    "type": "cross-chain-protocol",
+    "chains": ["ethereum", "bsc", "polygon", "arbitrum", "optimism", "avalanche"],
+    "verified": false
+  },
+  {
+    "name": "Across Protocol",
+    "slug": "across",
+    "url": "https://across.to",
+    "type": "cross-chain-protocol",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Hop Protocol",
+    "slug": "hop",
+    "url": "https://hop.exchange",
+    "type": "cross-chain-protocol",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "gnosis"],
+    "verified": false
+  },
+  {
+    "name": "Connext",
+    "slug": "connext",
+    "url": "https://connext.network",
+    "type": "cross-chain-protocol",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "bsc"],
+    "verified": false
+  }
+]

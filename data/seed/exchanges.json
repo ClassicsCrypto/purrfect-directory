@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Uniswap",
+    "slug": "uniswap",
+    "url": "https://uniswap.org",
+    "type": "DEX",
+    "chains": ["ethereum", "arbitrum", "optimism", "polygon", "base"],
+    "verified": false
+  },
+  {
+    "name": "Binance",
+    "slug": "binance",
+    "url": "https://binance.com",
+    "type": "CEX",
+    "chains": ["bsc", "ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Coinbase",
+    "slug": "coinbase",
+    "url": "https://coinbase.com",
+    "type": "CEX",
+    "chains": ["ethereum", "base", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Kraken",
+    "slug": "kraken",
+    "url": "https://kraken.com",
+    "type": "CEX",
+    "chains": ["ethereum", "bitcoin"],
+    "verified": false
+  },
+  {
+    "name": "OKX",
+    "slug": "okx",
+    "url": "https://okx.com",
+    "type": "CEX",
+    "chains": ["ethereum", "bsc", "okc"],
+    "verified": false
+  },
+  {
+    "name": "Bybit",
+    "slug": "bybit",
+    "url": "https://bybit.com",
+    "type": "CEX",
+    "chains": ["ethereum", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "dYdX",
+    "slug": "dydx",
+    "url": "https://dydx.exchange",
+    "type": "DEX",
+    "chains": ["ethereum", "dydx-chain"],
+    "verified": false
+  },
+  {
+    "name": "Curve Finance",
+    "slug": "curve",
+    "url": "https://curve.fi",
+    "type": "DEX",
+    "chains": ["ethereum", "arbitrum", "optimism", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Balancer",
+    "slug": "balancer",
+    "url": "https://balancer.fi",
+    "type": "DEX",
+    "chains": ["ethereum", "arbitrum", "optimism", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "1inch",
+    "slug": "1inch",
+    "url": "https://1inch.io",
+    "type": "DEX",
+    "chains": ["ethereum", "bsc", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Jupiter",
+    "slug": "jupiter",
+    "url": "https://jup.ag",
+    "type": "DEX",
+    "chains": ["solana"],
+    "verified": false
+  },
+  {
+    "name": "Raydium",
+    "slug": "raydium",
+    "url": "https://raydium.io",
+    "type": "DEX",
+    "chains": ["solana"],
+    "verified": false
+  },
+  {
+    "name": "GMX",
+    "slug": "gmx",
+    "url": "https://gmx.io",
+    "type": "DEX",
+    "chains": ["arbitrum", "avalanche"],
+    "verified": false
+  },
+  {
+    "name": "Hyperliquid",
+    "slug": "hyperliquid",
+    "url": "https://hyperliquid.xyz",
+    "type": "DEX",
+    "chains": ["hyperliquid-l1"],
+    "verified": false
+  },
+  {
+    "name": "SushiSwap",
+    "slug": "sushiswap",
+    "url": "https://sushi.com",
+    "type": "DEX",
+    "chains": ["ethereum", "arbitrum", "optimism", "polygon"],
+    "verified": false
+  }
+]

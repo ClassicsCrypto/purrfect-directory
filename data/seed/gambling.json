@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Rollbit",
+    "slug": "rollbit",
+    "url": "https://rollbit.com",
+    "type": "casino",
+    "chains": ["ethereum", "solana"],
+    "verified": false
+  },
+  {
+    "name": "Shuffle",
+    "slug": "shuffle",
+    "url": "https://shuffle.com",
+    "type": "casino",
+    "chains": ["ethereum", "solana"],
+    "verified": false
+  },
+  {
+    "name": "Stake",
+    "slug": "stake",
+    "url": "https://stake.com",
+    "type": "casino",
+    "chains": ["ethereum", "bitcoin"],
+    "verified": false
+  },
+  {
+    "name": "Polymarket",
+    "slug": "polymarket",
+    "url": "https://polymarket.com",
+    "type": "prediction-market",
+    "chains": ["polygon"],
+    "verified": false
+  },
+  {
+    "name": "Augur",
+    "slug": "augur",
+    "url": "https://augur.net",
+    "type": "prediction-market",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "degen.tips",
+    "slug": "degen-tips",
+    "url": "https://degen.tips",
+    "type": "social-betting",
+    "chains": ["base"],
+    "verified": false
+  },
+  {
+    "name": "Azuro",
+    "slug": "azuro",
+    "url": "https://azuro.org",
+    "type": "sports-betting",
+    "chains": ["polygon", "gnosis"],
+    "verified": false
+  },
+  {
+    "name": "Overtime Markets",
+    "slug": "overtime-markets",
+    "url": "https://overtimemarkets.xyz",
+    "type": "sports-betting",
+    "chains": ["arbitrum", "optimism"],
+    "verified": false
+  }
+]

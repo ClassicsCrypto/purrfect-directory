@@ -1,0 +1,162 @@
+[
+  {
+    "name": "CryptoPunks",
+    "slug": "cryptopunks",
+    "contract": "0xb47e3cd837dDF8e4c57F05d70Ab865de6e193BBB",
+    "chain": "ethereum",
+    "opensea_slug": "cryptopunks",
+    "verified": false
+  },
+  {
+    "name": "Bored Ape Yacht Club",
+    "slug": "bayc",
+    "contract": "0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D",
+    "chain": "ethereum",
+    "opensea_slug": "boredapeyachtclub",
+    "verified": false
+  },
+  {
+    "name": "Azuki",
+    "slug": "azuki",
+    "contract": "0xED5AF388653567Af2F388E6224dC7C4b3241C544",
+    "chain": "ethereum",
+    "opensea_slug": "azuki",
+    "verified": false
+  },
+  {
+    "name": "Pudgy Penguins",
+    "slug": "pudgy-penguins",
+    "contract": "0xBd3531dA5CF5857e7CfAA92426877b022e612cf8",
+    "chain": "ethereum",
+    "opensea_slug": "pudgypenguins",
+    "verified": false
+  },
+  {
+    "name": "Milady",
+    "slug": "milady",
+    "contract": "0x5Af0D9827E0c53E4799BB226655A1de152A425a5",
+    "chain": "ethereum",
+    "opensea_slug": "milady",
+    "verified": false
+  },
+  {
+    "name": "Nouns",
+    "slug": "nouns",
+    "contract": "0x9C8fF314C9Bc7F6e59A9d9225Fb22946427eDC03",
+    "chain": "ethereum",
+    "opensea_slug": "nouns",
+    "verified": false
+  },
+  {
+    "name": "Art Blocks",
+    "slug": "art-blocks",
+    "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+    "chain": "ethereum",
+    "opensea_slug": "art-blocks",
+    "verified": false
+  },
+  {
+    "name": "DeGods",
+    "slug": "degods",
+    "contract": "0x8821BeE2ba0dF28761AffF119D66390D594CD280",
+    "chain": "ethereum",
+    "opensea_slug": "degods",
+    "verified": false
+  },
+  {
+    "name": "Mars Cats Voyage",
+    "slug": "mars-cats-voyage",
+    "contract": "0x8f6b3b8a8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b",
+    "chain": "ethereum",
+    "opensea_slug": "mars-cats-voyage",
+    "verified": false
+  },
+  {
+    "name": "Checks",
+    "slug": "checks",
+    "contract": "0x34eEBEE6942d8Def3c125458D1a86e0A897fd6f9",
+    "chain": "ethereum",
+    "opensea_slug": "checks-vv-originals",
+    "verified": false
+  },
+  {
+    "name": "Doodles",
+    "slug": "doodles",
+    "contract": "0x8a90CAb2b38dba80c64b7734e58Ee1dB38B8992e",
+    "chain": "ethereum",
+    "opensea_slug": "doodles-official",
+    "verified": false
+  },
+  {
+    "name": "CloneX",
+    "slug": "clonex",
+    "contract": "0x49cF6f5d44E70224e2E23fDcdd2C053F30aDA28B",
+    "chain": "ethereum",
+    "opensea_slug": "clonex",
+    "verified": false
+  },
+  {
+    "name": "Moonbirds",
+    "slug": "moonbirds",
+    "contract": "0x23581767a106ae21c074b2276D25e5C3e136a68b",
+    "chain": "ethereum",
+    "opensea_slug": "proof-moonbirds",
+    "verified": false
+  },
+  {
+    "name": "Cool Cats",
+    "slug": "cool-cats",
+    "contract": "0x1A92f7381B9F03921564a437210bB9396471050C",
+    "chain": "ethereum",
+    "opensea_slug": "cool-cats-nft",
+    "verified": false
+  },
+  {
+    "name": "World of Women",
+    "slug": "world-of-women",
+    "contract": "0xe785E82358879F061BC3dcAC6f0444462D4b5330",
+    "chain": "ethereum",
+    "opensea_slug": "world-of-women-nft",
+    "verified": false
+  },
+  {
+    "name": "Meebits",
+    "slug": "meebits",
+    "contract": "0x7Bd29408f11D2bFC23c34f18275bBf23bB716Bc7",
+    "chain": "ethereum",
+    "opensea_slug": "meebits",
+    "verified": false
+  },
+  {
+    "name": "Chromie Squiggle",
+    "slug": "chromie-squiggle",
+    "contract": "0x059EDD72Cd353dF5106D2B9cC5ab83a52287aC3a",
+    "chain": "ethereum",
+    "opensea_slug": "chromie-squiggle-by-snowfro",
+    "verified": false
+  },
+  {
+    "name": "Ringers",
+    "slug": "ringers",
+    "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+    "chain": "ethereum",
+    "opensea_slug": "ringers-by-dmitri-cherniak",
+    "verified": false
+  },
+  {
+    "name": "Fidenza",
+    "slug": "fidenza",
+    "contract": "0xa7d8d9ef8D8Ce8992Df33D8b8CF4Aebabd5bD270",
+    "chain": "ethereum",
+    "opensea_slug": "fidenza-by-tyler-hobbs",
+    "verified": false
+  },
+  {
+    "name": "VeeFriends",
+    "slug": "veefriends",
+    "contract": "0xa3AEe8BcE55BEeA1951EF834b99f3Ac60d1ABeeB",
+    "chain": "ethereum",
+    "opensea_slug": "veefriends",
+    "verified": false
+  }
+]

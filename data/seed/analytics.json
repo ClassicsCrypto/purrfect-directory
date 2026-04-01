@@ -1,0 +1,98 @@
+[
+  {
+    "name": "Dune Analytics",
+    "slug": "dune-analytics",
+    "url": "https://dune.com",
+    "type": "sql-analytics",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base", "solana"],
+    "verified": false
+  },
+  {
+    "name": "Nansen",
+    "slug": "nansen",
+    "url": "https://nansen.ai",
+    "type": "wallet-analytics",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "NFTGo",
+    "slug": "nftgo",
+    "url": "https://nftgo.io",
+    "type": "nft-analytics",
+    "chains": ["ethereum", "polygon", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "Zapper",
+    "slug": "zapper",
+    "url": "https://zapper.xyz",
+    "type": "portfolio",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "DeBank",
+    "slug": "debank",
+    "url": "https://debank.com",
+    "type": "portfolio",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "Context",
+    "slug": "context",
+    "url": "https://context.app",
+    "type": "social-analytics",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Cielo Finance",
+    "slug": "cielo-finance",
+    "url": "https://cielo.finance",
+    "type": "nft-analytics",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Arkham Intelligence",
+    "slug": "arkham",
+    "url": "https://arkhamintelligence.com",
+    "type": "wallet-analytics",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Rotki",
+    "slug": "rotki",
+    "url": "https://rotki.com",
+    "type": "portfolio",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Zash",
+    "slug": "zash",
+    "url": "https://zash.gg",
+    "type": "nft-analytics",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Nftbirdies",
+    "slug": "nftbirdies",
+    "url": "https://nftbirdies.com",
+    "type": "nft-analytics",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Token Terminal",
+    "slug": "token-terminal",
+    "url": "https://tokenterminal.com",
+    "type": "protocol-analytics",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  }
+]

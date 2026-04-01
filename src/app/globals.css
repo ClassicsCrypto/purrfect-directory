@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* Cosmic color palette */
+  --color-cosmic-black: #0a0a1a;
+  --color-cosmic-navy: #0d0d2b;
+  --color-cosmic-purple: #1a0a2e;
+  --color-cosmic-accent: #7c3aed;
+  --color-cosmic-gold: #f59e0b;
+  --color-cosmic-cyan: #06b6d4;
+  --color-cosmic-white: #f8fafc;
+
+  /* Tier colors */
+  --color-tier-lurker: #6b7280;
+  --color-tier-observer: #3b82f6;
+  --color-tier-collector: #8b5cf6;
+  --color-tier-curator: #06b6d4;
+  --color-tier-legendary: #f59e0b;
+}
+
+:root {
+  --background: #0a0a1a;
+  --foreground: #f8fafc;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', -apple-system, sans-serif;
+  cursor: url('/images/paw-cursor.svg'), auto;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d2b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7c3aed;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+/* Animation keyframes */
+@keyframes floating {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes constellation-fade {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.animate-floating {
+  animation: floating 3s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-constellation {
+  animation: constellation-fade 1s ease-out forwards;
+}

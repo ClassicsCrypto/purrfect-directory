@@ -1,0 +1,98 @@
+[
+  {
+    "name": "MetaMask",
+    "slug": "metamask",
+    "url": "https://metamask.io",
+    "type": "browser-extension",
+    "chains": ["ethereum", "bsc", "polygon", "arbitrum", "optimism", "avalanche"],
+    "verified": false
+  },
+  {
+    "name": "Rainbow",
+    "slug": "rainbow",
+    "url": "https://rainbow.me",
+    "type": "mobile",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Coinbase Wallet",
+    "slug": "coinbase-wallet",
+    "url": "https://wallet.coinbase.com",
+    "type": "mobile-browser",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Phantom",
+    "slug": "phantom",
+    "url": "https://phantom.app",
+    "type": "browser-extension",
+    "chains": ["solana", "ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Rabby",
+    "slug": "rabby",
+    "url": "https://rabby.io",
+    "type": "browser-extension",
+    "chains": ["ethereum", "bsc", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Frame",
+    "slug": "frame",
+    "url": "https://frame.sh",
+    "type": "desktop",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Zerion",
+    "slug": "zerion",
+    "url": "https://zerion.io",
+    "type": "mobile-browser",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Argent",
+    "slug": "argent",
+    "url": "https://argent.xyz",
+    "type": "smart-wallet",
+    "chains": ["ethereum", "starknet"],
+    "verified": false
+  },
+  {
+    "name": "Safe",
+    "slug": "safe",
+    "url": "https://safe.global",
+    "type": "multisig",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "OKX Wallet",
+    "slug": "okx-wallet",
+    "url": "https://okx.com/web3",
+    "type": "browser-extension",
+    "chains": ["ethereum", "bsc", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Trust Wallet",
+    "slug": "trust-wallet",
+    "url": "https://trustwallet.com",
+    "type": "mobile",
+    "chains": ["ethereum", "bsc", "polygon", "solana"],
+    "verified": false
+  },
+  {
+    "name": "Backpack",
+    "slug": "backpack",
+    "url": "https://backpack.app",
+    "type": "browser-extension",
+    "chains": ["solana", "ethereum"],
+    "verified": false
+  }
+]

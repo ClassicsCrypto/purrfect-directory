@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Nifty Island",
+    "slug": "nifty-island",
+    "url": "https://niftyisland.com",
+    "type": "metaverse-game",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Pixels",
+    "slug": "pixels",
+    "url": "https://pixels.xyz",
+    "type": "farming-game",
+    "chains": ["ronin"],
+    "verified": false
+  },
+  {
+    "name": "Otherside",
+    "slug": "otherside",
+    "url": "https://otherside.xyz",
+    "type": "metaverse",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Axie Infinity",
+    "slug": "axie-infinity",
+    "url": "https://axieinfinity.com",
+    "type": "battler",
+    "chains": ["ronin"],
+    "verified": false
+  },
+  {
+    "name": "Gods Unchained",
+    "slug": "gods-unchained",
+    "url": "https://godsunchained.com",
+    "type": "card-game",
+    "chains": ["immutable-x"],
+    "verified": false
+  },
+  {
+    "name": "Illuvium",
+    "slug": "illuvium",
+    "url": "https://illuvium.io",
+    "type": "rpg",
+    "chains": ["immutable-x"],
+    "verified": false
+  },
+  {
+    "name": "Star Atlas",
+    "slug": "star-atlas",
+    "url": "https://staratlas.com",
+    "type": "space-mmo",
+    "chains": ["solana"],
+    "verified": false
+  },
+  {
+    "name": "Big Time",
+    "slug": "big-time",
+    "url": "https://bigtime.gg",
+    "type": "rpg",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Alien Worlds",
+    "slug": "alien-worlds",
+    "url": "https://alienworlds.io",
+    "type": "mining-game",
+    "chains": ["wax", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "Splinterlands",
+    "slug": "splinterlands",
+    "url": "https://splinterlands.com",
+    "type": "card-game",
+    "chains": ["hive"],
+    "verified": false
+  },
+  {
+    "name": "Ember Sword",
+    "slug": "ember-sword",
+    "url": "https://embersword.com",
+    "type": "mmorpg",
+    "chains": ["polygon"],
+    "verified": false
+  },
+  {
+    "name": "Shrapnel",
+    "slug": "shrapnel",
+    "url": "https://shrapnel.com",
+    "type": "fps",
+    "chains": ["avalanche"],
+    "verified": false
+  },
+  {
+    "name": "Parallel",
+    "slug": "parallel",
+    "url": "https://parallel.life",
+    "type": "card-game",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Parallel Colony",
+    "slug": "parallel-colony",
+    "url": "https://colony.parallel.life",
+    "type": "strategy",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Cross The Ages",
+    "slug": "cross-the-ages",
+    "url": "https://crosstheages.com",
+    "type": "card-game",
+    "chains": ["polygon"],
+    "verified": false
+  }
+]

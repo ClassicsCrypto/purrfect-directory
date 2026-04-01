@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Decentraland",
+    "slug": "decentraland",
+    "url": "https://decentraland.org",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "The Sandbox",
+    "slug": "the-sandbox",
+    "url": "https://sandbox.game",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "Otherside",
+    "slug": "otherside",
+    "url": "https://otherside.xyz",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Somnium Space",
+    "slug": "somnium-space",
+    "url": "https://somniumspace.com",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Voxels",
+    "slug": "voxels",
+    "url": "https://voxels.com",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Hyperfy",
+    "slug": "hyperfy",
+    "url": "https://hyperfy.io",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Oncyber",
+    "slug": "oncyber",
+    "url": "https://oncyber.io",
+    "chains": ["ethereum", "polygon", "base"],
+    "verified": false
+  },
+  {
+    "name": "Spatial",
+    "slug": "spatial",
+    "url": "https://spatial.io",
+    "chains": ["ethereum", "polygon"],
+    "verified": false
+  },
+  {
+    "name": "NeosVR",
+    "slug": "neosvr",
+    "url": "https://neos.com",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Webaverse",
+    "slug": "webaverse",
+    "url": "https://webaverse.com",
+    "chains": ["ethereum"],
+    "verified": false
+  }
+]

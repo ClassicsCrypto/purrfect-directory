@@ -1,0 +1,122 @@
+[
+  {
+    "name": "OpenZeppelin",
+    "slug": "openzeppelin",
+    "url": "https://openzeppelin.com",
+    "type": "smart-contract-library",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Hardhat",
+    "slug": "hardhat",
+    "url": "https://hardhat.org",
+    "type": "development-framework",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Foundry",
+    "slug": "foundry",
+    "url": "https://getfoundry.sh",
+    "type": "development-framework",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Alchemy",
+    "slug": "alchemy",
+    "url": "https://alchemy.com",
+    "type": "node-provider",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Infura",
+    "slug": "infura",
+    "url": "https://infura.io",
+    "type": "node-provider",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Thirdweb",
+    "slug": "thirdweb",
+    "url": "https://thirdweb.com",
+    "type": "sdk-platform",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "base"],
+    "verified": false
+  },
+  {
+    "name": "Chainlink",
+    "slug": "chainlink",
+    "url": "https://chain.link",
+    "type": "oracle",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "bsc"],
+    "verified": false
+  },
+  {
+    "name": "The Graph",
+    "slug": "the-graph",
+    "url": "https://thegraph.com",
+    "type": "indexing",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Moralis",
+    "slug": "moralis",
+    "url": "https://moralis.io",
+    "type": "backend-platform",
+    "chains": ["ethereum", "polygon", "bsc", "arbitrum"],
+    "verified": false
+  },
+  {
+    "name": "QuickNode",
+    "slug": "quicknode",
+    "url": "https://quicknode.com",
+    "type": "node-provider",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism", "solana"],
+    "verified": false
+  },
+  {
+    "name": "Tenderly",
+    "slug": "tenderly",
+    "url": "https://tenderly.co",
+    "type": "monitoring-debugging",
+    "chains": ["ethereum", "polygon", "arbitrum", "optimism"],
+    "verified": false
+  },
+  {
+    "name": "Remix IDE",
+    "slug": "remix",
+    "url": "https://remix.ethereum.org",
+    "type": "ide",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Scaffold-ETH",
+    "slug": "scaffold-eth",
+    "url": "https://scaffoldeth.io",
+    "type": "boilerplate",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Wagmi",
+    "slug": "wagmi",
+    "url": "https://wagmi.sh",
+    "type": "react-hooks",
+    "chains": ["ethereum"],
+    "verified": false
+  },
+  {
+    "name": "Viem",
+    "slug": "viem",
+    "url": "https://viem.sh",
+    "type": "typescript-library",
+    "chains": ["ethereum"],
+    "verified": false
+  }
+]
