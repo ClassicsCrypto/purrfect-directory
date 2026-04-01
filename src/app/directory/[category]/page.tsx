@@ -2,6 +2,7 @@ import { readFileSync, existsSync } from 'fs'
 import path from 'path'
 import { notFound } from 'next/navigation'
 import ListingCard from '@/components/directory/ListingCard'
+import Breadcrumbs from '@/components/ui/Breadcrumbs'
 
 const CATEGORIES = ['exchanges', 'nft-ips', 'games', 'metaverses', 'analytics', 'events', 'developer-resources', 'gambling', 'wallets', 'bridges']
 
@@ -56,6 +57,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   return (
     <main className="min-h-screen bg-[#0a0a1a] text-[#f8fafc] py-20 px-8">
       <div className="max-w-7xl mx-auto">
+        <Breadcrumbs crumbs={[
+          { label: 'Home', href: '/' },
+          { label: 'Directory', href: '/directory' },
+          { label: CATEGORY_NAMES[category] }
+        ]} />
         <h1 className="text-5xl font-bold mb-4">{CATEGORY_NAMES[category]}</h1>
         <p className="text-xl text-gray-400 mb-12">{listings.length} listings</p>
 

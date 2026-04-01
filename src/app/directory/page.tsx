@@ -4,7 +4,7 @@ import CategoryGrid from '@/components/directory/CategoryGrid'
 
 const CATEGORIES = [
   { name: 'Exchanges', slug: 'exchanges', icon: '💱', description: 'DEXs and centralized exchanges' },
-  { name: 'NFT IPs', slug: 'nft-ips', icon: '🎨', description: 'Blue-chip NFT collections' },
+  { name: 'NFT IPs', slug: 'nft-ips', icon: '🖼️', description: 'Blue-chip NFT collections' },
   { name: 'Games', slug: 'games', icon: '🎮', description: 'Web3 gaming platforms' },
   { name: 'Metaverses', slug: 'metaverses', icon: '🌐', description: 'Virtual worlds and platforms' },
   { name: 'Analytics', slug: 'analytics', icon: '📊', description: 'Data and analytics tools' },

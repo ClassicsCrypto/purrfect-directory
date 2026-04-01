@@ -38,7 +38,7 @@ export default function HomePage() {
           </div>
           <div>
             <div className="text-5xl font-bold text-[#06b6d4] mb-2">
-              <CounterNumber target={1000} suffix="+" />
+              <CounterNumber target={131} />
             </div>
             <div className="text-lg text-gray-400">Web3 Listings</div>
           </div>

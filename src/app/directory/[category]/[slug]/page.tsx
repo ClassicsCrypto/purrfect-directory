@@ -2,8 +2,22 @@ import { readFileSync, existsSync } from 'fs'
 import path from 'path'
 import { notFound } from 'next/navigation'
 import Link from 'next/link'
+import Breadcrumbs from '@/components/ui/Breadcrumbs'
 
 const CATEGORIES = ['exchanges', 'nft-ips', 'games', 'metaverses', 'analytics', 'events', 'developer-resources', 'gambling', 'wallets', 'bridges']
+
+const CATEGORY_NAMES: Record<string, string> = {
+  'exchanges': 'Exchanges',
+  'nft-ips': 'NFT IPs',
+  'games': 'Games',
+  'metaverses': 'Metaverses',
+  'analytics': 'Analytics',
+  'events': 'Events',
+  'developer-resources': 'Dev Resources',
+  'gambling': 'Gambling',
+  'wallets': 'Wallets',
+  'bridges': 'Bridges',
+}
 
 export async function generateStaticParams() {
   const params: { category: string; slug: string }[] = []
@@ -88,9 +102,12 @@ export default async function ListingDetailPage({ params }: { params: Promise<{ 
       />
 
       <div className="max-w-4xl mx-auto">
-        <Link href={`/directory/${category}`} className="text-[#7c3aed] hover:text-[#7c3aed]/80 mb-6 inline-block">
-          ← Back to {category}
-        </Link>
+        <Breadcrumbs crumbs={[
+          { label: 'Home', href: '/' },
+          { label: 'Directory', href: '/directory' },
+          { label: CATEGORY_NAMES[category] || category, href: `/directory/${category}` },
+          { label: listing.name }
+        ]} />
 
         <h1 className="text-5xl font-bold mb-6">{listing.name}</h1>
 

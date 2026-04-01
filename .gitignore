@@ -44,3 +44,4 @@ BUILD_PROMPT*.md
 build-*.txt
 temp_backup/
 .env.local
+.vercel
